@@ -1,0 +1,15 @@
+{
+  "name": "Mortabio",
+  "version": "0.1.1",
+  "manifest_version": 1,
+  "author": "Mortabio",
+  "description": "Dice roller, contests, resist rolls, and a character sheet for the Mortabio TTRPG ruleset.",
+  "icon": "/Mort-the-bio/icon.svg",
+  "action": {
+    "title": "Mortabio",
+    "icon": "/Mort-the-bio/icon.svg",
+    "popover": "/Mort-the-bio/index.html",
+    "width": 440,
+    "height": 680
+  }
+}
